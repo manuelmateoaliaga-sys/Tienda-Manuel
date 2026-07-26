@@ -1,0 +1,191 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+body{
+    background-color:#f4f6f9;
+    color: #333;
+    line-height: 1,6;
+}
+/*-----------Cabecera-----------*/
+header{
+    background: linear-gradient(135 deg #0d47a1, #1976d2);
+    color: #333;
+    padding: 25px;
+    text-align: center;
+}
+header h1{
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+nav a:hover{
+    color: #ffeb3b;
+}
+/* ===== SECCIONES ===== */
+section{
+    width: 85%;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+     box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+h2{
+    text-align: center;
+    color: #0d47a1;
+    margin-bottom: 20px;
+}
+
+h3{
+        color: #1976d2;
+}
+/* ===== INICIO ===== */
+#inicio{
+    text-align: center;
+}
+button{
+     background: #1976d2;
+     color: white;
+     border: none;
+     padding: 12px 25px;
+     margin-top: 20px;
+     border-radius: 25px;
+     cursor: pointer;
+     font-size: 16px;
+     transition: 0,3s;
+    }
+button:hover{
+    background:  #0d47a1;
+    
+}
+
+ /* ===== SERVICIOS ===== */
+ #servicios{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+ }
+ #servicios h2{
+    width: 100px;
+ }
+ article{
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 12px;
+    width: 280px;
+    text-align:center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+ }
+ /* ===== PROYECTOS ===== */
+ #proyectos{
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+ }
+ #proyecto2{
+    width: 100%;
+ }
+ .proyecto{
+    background: white;
+    width: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    text-align: center;
+    padding-bottom: 20px;
+
+ }
+ .proyecto img{
+    width: 90%;
+    height: 120px;
+    object-fit: cover;
+ }
+ .proyecto h3{
+    margin-top: 15px;
+ }
+ /* ===== NOTICIAS ===== */
+ aside{
+    width: 85%;
+    margin: auto;
+    background: #e3f2fd;
+    padding: 25px;
+    border-radius: 15px;
+ }
+aside ul{
+    list-style: none;
+}
+ aside li{
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+/* ===== EQUIPO ===== */
+#equipo{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+#equipoh2{
+    width: 100%;
+}
+/* ===== FORMULARIO ===== */
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+input , textarea{
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+textarea{
+    height: 120px;
+    resize: none;
+}
+/* ===== FOOTER ===== */
+footer{
+    background:  #0d47a1;
+    color:white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+footer nav{
+    margin-top: 15px;
+}
+footer a{
+    margin: 0 10px;
+    color: white;
+}
+/* ===== RESPONSIVE PARA MÓVILES ===== */
+header h1{
+    font-size: 2rem;
+
+}
+nav ul{
+    flex-direction: column;
+}
+section,
+aside{
+    width: 95%;
+
+}
+article,
+.proyecto{
+    width:100%;
+}
